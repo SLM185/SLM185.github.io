@@ -118,3 +118,17 @@ ul.plain li{margin-bottom:6px}
 .dock .meter{margin:auto 10px 14px}
 section[id],h3[id]{scroll-margin-top:24px}
 @media (max-width:860px){.dock nav .sub,.dock .contact{display:none}}
+
+.dock nav .grp{margin:14px 0 2px 14px;font-size:13px;color:var(--muted)}
+.dock nav a.g{padding-left:26px}
+.dock nav .sub.g{margin-left:34px}
+
+table.ts{min-width:900px}
+table.ts th{font-size:12px;vertical-align:bottom;width:11%}
+table.ts th:first-child{width:24%}
+table.ts th:nth-child(2){width:10%}
+table.ts td.act{font-weight:500}
+table.ts td.per{color:var(--muted);font-style:italic;font-size:14px}
+table.ts td.y{border-left:1px solid var(--edge);height:52px}
+table.ts tr.grp td{background:rgba(90,174,255,.14);color:var(--ink);font:800 18px "Bricolage Grotesque",sans-serif;padding:12px 14px}
+section[id],tr[id]{scroll-margin-top:24px}
